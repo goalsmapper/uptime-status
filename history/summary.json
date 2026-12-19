@@ -4,18 +4,20 @@
     "url": "https://goalsmapper.com",
     "icon": "https://icons.duckduckgo.com/ip3/goalsmapper.com.ico",
     "slug": "goals-mapper-website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 829,
-    "timeDay": 192,
-    "timeWeek": 442,
-    "timeMonth": 648,
-    "timeYear": 829,
-    "dailyMinutesDown": {}
+    "time": 823,
+    "timeDay": 149,
+    "timeWeek": 432,
+    "timeMonth": 609,
+    "timeYear": 823,
+    "dailyMinutesDown": {
+      "2026-12-19": 0
+    }
   },
   {
     "name": "GoalsMapper Platform",
@@ -30,7 +32,7 @@
     "uptimeYear": "100.00%",
     "time": 890,
     "timeDay": 738,
-    "timeWeek": 891,
+    "timeWeek": 870,
     "timeMonth": 879,
     "timeYear": 890,
     "dailyMinutesDown": {}
@@ -48,7 +50,7 @@
     "uptimeYear": "100.00%",
     "time": 1285,
     "timeDay": 1078,
-    "timeWeek": 1270,
+    "timeWeek": 1254,
     "timeMonth": 1260,
     "timeYear": 1285,
     "dailyMinutesDown": {}
