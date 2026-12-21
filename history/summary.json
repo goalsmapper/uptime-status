@@ -6,15 +6,15 @@
     "slug": "goals-mapper-website",
     "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "87.48%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "98.21%",
     "uptimeMonth": "99.59%",
     "uptimeYear": "99.89%",
-    "time": 822,
-    "timeDay": 534,
-    "timeWeek": 495,
-    "timeMonth": 617,
-    "timeYear": 822,
+    "time": 817,
+    "timeDay": 210,
+    "timeWeek": 504,
+    "timeMonth": 580,
+    "timeYear": 817,
     "dailyMinutesDown": {
       "2026-12-19": 180
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 890,
-    "timeDay": 933,
-    "timeWeek": 878,
-    "timeMonth": 881,
-    "timeYear": 890,
+    "time": 891,
+    "timeDay": 957,
+    "timeWeek": 901,
+    "timeMonth": 884,
+    "timeYear": 891,
     "dailyMinutesDown": {}
   },
   {
@@ -49,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1286,
-    "timeDay": 1352,
-    "timeWeek": 1266,
-    "timeMonth": 1263,
+    "timeDay": 1289,
+    "timeWeek": 1289,
+    "timeMonth": 1264,
     "timeYear": 1286,
     "dailyMinutesDown": {}
   }
